@@ -1,4 +1,4 @@
-#Mida veebileht tutvustab või mis on selle lehe eesmärk?
+# Mida veebileht tutvustab või mis on selle lehe eesmärk?
 
 Veebileht on interactive-story-taoline lustakas mäng/lugemine.
 Teemaks on päev üliõpilase elus.
