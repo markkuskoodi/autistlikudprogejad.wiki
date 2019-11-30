@@ -21,8 +21,8 @@ Kõikide tiimiliikmete vahel jagunes töö võrdselt.
 
 ## Millised raskused esinesid? Mida õppisite?
 
-Õppisime, et css-is saab exceptione kirjutada. Nt et muudatused käivad mingi classi kohta, aga sealt on välja arvatud nt paragraafid.
-Saime üleüldiselt meelde tuletada oma htmli ja css-i oskusi.
+Õppisime, et css-is saab exceptione kirjutada. Näiteks et muudatused käivad mingi classi kohta, aga sealt on välja arvatud paragraafid.
+Saime üleüldiselt meelde tuletada oma HTML-i ja CSS-i oskusi.
 Veebilehte valmistades saime ka teadmisi veebilehe disaini osas, millised värvid üksteisega sobivad,
 kuidas oleks ilus elemente paigutada, jne.
 
