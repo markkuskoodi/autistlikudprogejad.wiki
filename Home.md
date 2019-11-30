@@ -11,7 +11,7 @@ Teemaks on päev üliõpilase elus.
 3. Elina Meier
 
 
-##Milline on tiimisisene tööjaotus?
+## Milline on tiimisisene tööjaotus?
 
 Kristjan- HTML, CSS ja story
 Elina- HTML, CSS ja story
@@ -19,7 +19,7 @@ Markkus- Javascript, HTML, CSS
 Kõikide tiimiliikmete vahel jagunes töö võrdselt
 
 
-##Millised raskused esinesid? Mida õppisite?
+## Millised raskused esinesid? Mida õppisite?
 
 Õppisime, et css-is saab exceptione kirjutada. Nt et muudatused käivad mingi classi kohta, aga sealt on välja arvatud nt paragraafid.
 Saime üleüldiselt meelde tuletada oma htmli ja css-i oskusi.
