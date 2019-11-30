@@ -17,7 +17,7 @@ Teemaks on päev üliõpilase elus.
 
 ***
 
-Kõikide tiimiliikmete vahel jagunes töö võrdselt
+Kõikide tiimiliikmete vahel jagunes töö võrdselt.
 
 ## Millised raskused esinesid? Mida õppisite?
 
