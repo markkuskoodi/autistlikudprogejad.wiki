@@ -13,9 +13,12 @@ Teemaks on päev üliõpilase elus.
 
 ## Milline on tiimisisene tööjaotus?
 
-Kristjan- HTML, CSS ja story
-Elina- HTML, CSS ja story
-Markkus- Javascript, HTML, CSS
+* Kristjan- HTML, CSS ja story
+* Elina- HTML, CSS ja story
+* Markkus- Javascript, HTML, CSS
+
+***
+
 Kõikide tiimiliikmete vahel jagunes töö võrdselt
 
 
