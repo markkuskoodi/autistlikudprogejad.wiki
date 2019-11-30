@@ -3,13 +3,11 @@
 Veebileht on interactive-story-taoline lustakas mäng/lugemine.
 Teemaks on päev üliõpilase elus.
 
-
 ## Kes on tiimiliikmed?
 
 1. Kristjan Pühvel
 2. Markkus Koodi
 3. Elina Meier
-
 
 ## Milline on tiimisisene tööjaotus?
 
@@ -20,7 +18,6 @@ Teemaks on päev üliõpilase elus.
 ***
 
 Kõikide tiimiliikmete vahel jagunes töö võrdselt
-
 
 ## Millised raskused esinesid? Mida õppisite?
 
