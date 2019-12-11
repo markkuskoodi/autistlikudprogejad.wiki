@@ -36,3 +36,6 @@ et oleks põnev nii endal kui ka uutel lugejatel, pidades silmas seda, et lugu l
 
 Arendasime koostööoskusi ja mõistsime, et igal inimesel on erinev sobiv töötamise aeg. Kellele sobib päeval ja kellele sobib öösel 1 päev enne tähtaega.
 
+Päris kasulik on koos kirjutada koodi VSCODE live share'iga, sest nii saab vältida merge conflicte gitiga.
+
+
