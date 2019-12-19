@@ -28,7 +28,7 @@ kuidas oleks ilus elemente paigutada, jne.
 
 Saime kasutusse panna oma gümnaasiumis omandatud eesti õigekeele oskused.
 
-Õppisime pinnapealselt kasutama javascripti.
+Õppisime pinnapealselt kasutama javascripti. Siin võime tänada oma sõpra Mattias Kurvitast, kes andis nõu ja jagad näpu näiteid kuidas Javascripti kirjutada ning ilusal kujul stuktureerida.
 
 Leidsime, et kirjanikutöö on tunduvalt keerulisem, kui esialgselt näib, eriti "Branching" lugusid kirjutades.
 Tuli mitmel korral ette küsimusi, et kuidas mingi mõtterada teisega ühendada ja kuidas kirjutada lugu selliselt,
